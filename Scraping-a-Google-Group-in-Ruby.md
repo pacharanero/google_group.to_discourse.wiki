@@ -17,7 +17,7 @@ Because of the in-browser rendering of the content, we had to scroll right to th
 * get the message ID
 * get the raw message for each message ID
 * append the whole lot to a hash:
-
+`
     topic = { title:,                                                        #title of the topic
               url:,                                                          #url of the topic
               thread_id,                                                     #google groups thread id for that topic
@@ -26,7 +26,7 @@ Because of the in-browser rendering of the content, we had to scroll right to th
                            ...                                               #capture rest of messages in same way
                          ]
             }
-
+`
 ##HTML Element Class Names in Google Groups
 The content of a Google Group seems to be obfuscated - so the element class names are meaningless:
 
