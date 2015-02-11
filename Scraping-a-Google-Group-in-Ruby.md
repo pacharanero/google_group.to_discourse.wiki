@@ -1,4 +1,3 @@
-#scraping a google group in Ruby
 The content of a Google group is rendered in JavaScript in the browser, so initial attempts to use Mechanize met with failure: although we could log in, we only saw a series of navigation links and none of the actual group content. This is similar to the experience of this blogger which I found when doing initial research for the project: 
 
 Because of this we thought we should try using a browser driver like Selenium (rather than the simple web requests made by Mechanize).
@@ -16,16 +15,17 @@ Because of the in-browser rendering of the content, we had to scroll right to th
 * click on the message snippets to expand them
 * get the message ID
 * get the raw message for each message ID
-* append the whole lot to a hash:
+* append the whole lot to an array of hashes``````:
+
 `
-    topic = { title:,                                                        #title of the topic
-              url:,                                                          #url of the topic
-              thread_id,                                                     #google groups thread id for that topic
-              messages = [ { 1st_message_id:, 1st_message_raw_email: } ,     #capture 1st message
-                           { 2nd_message_id:, 2nd_message_raw_email: } ,     #capture 2nd message
-                           ...                                               #capture rest of messages in same way
-                         ]
-            }
+    `topic = { title:,                                                        #title of the topic`
+              `url:,                                                          #url of the topic`
+              `thread_id,                                                     #google groups thread id for that topic`
+              `messages = [ { 1st_message_id:, 1st_message_raw_email: } ,     #capture 1st message`
+                           `{ 2nd_message_id:, 2nd_message_raw_email: } ,     #capture 2nd message`
+                           `...                                               #capture rest of messages in same way`
+                         `]`
+            `}`
 `
 ##HTML Element Class Names in Google Groups
 The content of a Google Group seems to be obfuscated - so the element class names are meaningless:
