@@ -10,6 +10,8 @@ Because of the in-browser rendering of the content, we had to scroll right to th
 
 `if !topic.nil? and !topic.attribute(:href).nil? and topic.attribute(:href).include? "#!topic/"`
 
+I tried a number of methods to make Selenium scroll automagically to the bottom of the page but unfortunately none seemed to work reliably, so I was reduced to asking the user to scroll down manually! If anyone has any gems of advice in this area I'd be very appreciative of working suggestions!
+
 ##Getting content of a single topic
 * navigate to the topic
 * click on the message snippets to expand them
