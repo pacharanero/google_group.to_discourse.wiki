@@ -38,8 +38,7 @@ find_elements(:class, 'GFP-UI5CA1B')
 ####elements with content of post
 find_elements(:class, 'GFP-UI5CCKB')
 
-#Scraping A Google Group into Discourse
-There is some initial information here https://meta.discourse.org/t/import-from-google-groups-to-discourse/7307/2 but no gold standard solution as yet. I aim to make our Google Group Scraping code suitable for reuse for scraping other projects.
+
 
 
 
