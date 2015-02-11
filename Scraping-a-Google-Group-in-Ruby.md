@@ -33,6 +33,18 @@ topic = { title:,                                      #title of the topic
 * convert to JSON for saving and save to local disk
 
 ##Parsing all the Cruft
+by loading the raw email text into a Mail Gem object, we can easily get hold of:
+`mail_object.from` (String of email address of sender)
+`mail_object.date` (as DateTime object)
+
+In some cases, Mail can also parse the content of the body and give you a 
+`mail_object.text_part`
+
+Which needs to be rendered readable with
+`CGI.unescapeHTML(mail_object.text_part.body.to_s)`
+
+In other cases, Mail cannot parse out the text content of the email, so I had to be happy with splitting the raw mail body to get rid of the header as best I could, and take the 2nd part (with the text in)
+`CGI.unescapeHTML(mail_object.body.raw_source.split("MIME-Version:").last)`
 
 
 
