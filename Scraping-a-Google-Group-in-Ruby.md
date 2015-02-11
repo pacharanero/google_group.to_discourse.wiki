@@ -30,6 +30,9 @@ topic = { title:,                                      #title of the topic
         }
 ```
 
+* convert to JSON for saving and save to local disk
+
+##Parsing all the Cruft
 
 
 
