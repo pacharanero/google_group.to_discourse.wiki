@@ -18,27 +18,16 @@ Because of the in-browser rendering of the content, we had to scroll right to th
 * append the whole lot to an array of `topic` hashes:
 
 ```ruby
-topic = { title:,                        #title of the topic
-          url:,                          #url of the topic
-          thread_id,                     #google groups thread id for that topic
-          messages = [ { 1st_message_id:, 1st_message_raw_email: } ,   #capture 1st message
-                       { 2nd_message_id:, 2nd_message_raw_email: } ,   #capture 2nd message
-                       ...                                             #capture rest of messages in same way...
+topic = { title:,                                      #title of the topic
+          url:,                                        #url of the topic
+          thread_id:,                                  #google groups thread id for that topic
+          messages = [ { message_id:, raw_email: } ,   #capture 1st message
+                       { message_id:, raw_email: } ,   #capture 2nd message
+                       ...                             #capture rest of messages in same way...
                        ]
         }
 ```
 
-##HTML Element Class Names in Google Groups
-The content of a Google Group seems to be obfuscated - so the element class names are meaningless:
-
-####message snippets (click on them to expand messages)
-find_elements(:class, 'GFP-UI5CCLB')
-
-####elements with name of author
-find_elements(:class, 'GFP-UI5CA1B')
-
-####elements with content of post
-find_elements(:class, 'GFP-UI5CCKB')
 
 
 
