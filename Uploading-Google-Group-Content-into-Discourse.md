@@ -1,5 +1,4 @@
-#Scraping A Google Group into Discourse
-There is some initial information here https://meta.discourse.org/t/import-from-google-groups-to-discourse/7307/2 but no gold standard solution as yet. I aim to make our Google Group Scraping code suitable for reuse for scraping other projects.
+There is some initial information here [https://meta.discourse.org/t/import-from-google-groups-to-discourse/7307/2](https://meta.discourse.org/t/import-from-google-groups-to-discourse/7307/2) but no gold standard solution as yet. I aim to make our Google Group Scraping code suitable for reuse for scraping other projects.
 
 Because of the difficulties encountered in getting the data out, and then getting the data in a usable form, I split the process into 2 sections:
 
